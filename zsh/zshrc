@@ -6,7 +6,6 @@
 setopt AUTO_CD NO_BEEP AUTO_PUSHD PUSHD_IGNORE_DUPS
 export PROMPT_EOL_MARK=""
 export EDITOR="fresh"
-[[ $OSTYPE == darwin* ]] && export VISUAL="code" || export VISUAL="$EDITOR"
 
 # --- History (atuin owns search; zsh history stays as a fallback) ---
 HISTFILE="$HOME/.zsh_history"
@@ -44,7 +43,7 @@ antidote load "$HOME/.config/zsh/plugins.txt"
 # --- Functions (aliases cannot cd or take arguments) ---
 alias -- -='cd -'
 mkcd() { mkdir -p "$1" && cd "$1"; }
-e() { if (( $# )); then code "$@"; else code .; fi }
+e() { if (( $# )); then zed "$@"; else zed .; fi }
 y() {  # yazi, cd to its last directory on exit
   local tmp="$(mktemp -t yazi-cwd.XXXXXX)" cwd
   yazi "$@" --cwd-file="$tmp"
