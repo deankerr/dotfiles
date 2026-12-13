@@ -31,6 +31,7 @@ yazi = "latest"
 zoxide = "latest"
 "github:sinelaw/fresh" = "latest"
 "github:michel-kraemer/zsh-patina" = "latest"
+"github:pamburus/hl" = "latest"
 
 # Global npm CLIs
 "npm:agent-browser" = "latest"
