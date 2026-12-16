@@ -54,8 +54,6 @@ y() {  # yazi, cd to its last directory on exit
 # --- macOS ---
 if [[ $OSTYPE == darwin* ]]; then
   export HOMEBREW_NO_ENV_HINTS=true HOMEBREW_DOWNLOAD_CONCURRENCY=auto
-  export TAILSCALE_BE_CLI=1  # the App Store Tailscale app contains the CLI
-  alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"
 fi
 
 # --- Tools ---
