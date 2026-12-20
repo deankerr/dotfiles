@@ -89,3 +89,4 @@ rsync-web = "rsync --compress --human-readable --links --partial --progress --re
 "~/.config/herdr/config.toml" = { source = "~/code/dotfiles/herdr/config.toml", mode = "symlink" }
 "~/.config/zsh-patina/config.toml" = { source = "~/code/dotfiles/zsh-patina/config.toml", mode = "symlink" }
 "~/.config/zsh-patina/theme.toml" = { source = "~/code/dotfiles/zsh-patina/theme.toml", mode = "symlink" }
+"~/.config/oh-my-posh/prompt.omp.json" = { source = "~/code/dotfiles/oh-my-posh/prompt.omp.json", mode = "symlink" }

@@ -61,7 +61,7 @@ eval "$(mise activate zsh)"
 
 eval "$(zoxide init zsh)"
 eval "$(atuin init zsh)"
-eval "$(oh-my-posh init zsh)"  # default theme
+eval "$(oh-my-posh init zsh --config ~/.config/oh-my-posh/prompt.omp.json)"
 
 # --- Machine-local overrides, then highlighting last ---
 [[ -r "$HOME/.config/zsh/local.zsh" ]] && source "$HOME/.config/zsh/local.zsh"
