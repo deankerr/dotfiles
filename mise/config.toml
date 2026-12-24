@@ -41,7 +41,6 @@ zoxide = "latest"
 "npm:typescript" = "latest"
 "npm:typescript-language-server" = "latest"
 "npm:vercel" = "latest"
-"npm:vibe-rules" = "latest"
 "npm:vscode-langservers-extracted" = "latest"
 
 # Interactive aliases (bash and zsh, needs `mise activate`). Shell functions live in zshrc.
@@ -81,12 +80,12 @@ rsync-web = "rsync --compress --human-readable --links --partial --progress --re
 
 # Files deployed from this repo. Edit the repo copy; ~ holds symlinks.
 [dotfiles]
-"~/.zshenv" = { source = "~/code/dotfiles/zsh/zshenv", mode = "symlink" }
-"~/.zprofile" = { source = "~/code/dotfiles/zsh/zprofile", mode = "symlink" }
-"~/.zshrc" = { source = "~/code/dotfiles/zsh/zshrc", mode = "symlink" }
-"~/.config/zsh/plugins.txt" = { source = "~/code/dotfiles/zsh/plugins.txt", mode = "symlink" }
-"~/.config/atuin/config.toml" = { source = "~/code/dotfiles/atuin/config.toml", mode = "symlink" }
-"~/.config/herdr/config.toml" = { source = "~/code/dotfiles/herdr/config.toml", mode = "symlink" }
-"~/.config/zsh-patina/config.toml" = { source = "~/code/dotfiles/zsh-patina/config.toml", mode = "symlink" }
-"~/.config/zsh-patina/theme.toml" = { source = "~/code/dotfiles/zsh-patina/theme.toml", mode = "symlink" }
-"~/.config/oh-my-posh/prompt.omp.json" = { source = "~/code/dotfiles/oh-my-posh/prompt.omp.json", mode = "symlink" }
+"~/.zshenv" = { source = "~/dotfiles/zsh/zshenv", mode = "symlink" }
+"~/.zprofile" = { source = "~/dotfiles/zsh/zprofile", mode = "symlink" }
+"~/.zshrc" = { source = "~/dotfiles/zsh/zshrc", mode = "symlink" }
+"~/.config/zsh/plugins.txt" = { source = "~/dotfiles/zsh/plugins.txt", mode = "symlink" }
+"~/.config/atuin/config.toml" = { source = "~/dotfiles/atuin/config.toml", mode = "symlink" }
+"~/.config/herdr/config.toml" = { source = "~/dotfiles/herdr/config.toml", mode = "symlink" }
+"~/.config/zsh-patina/config.toml" = { source = "~/dotfiles/zsh-patina/config.toml", mode = "symlink" }
+"~/.config/zsh-patina/theme.toml" = { source = "~/dotfiles/zsh-patina/theme.toml", mode = "symlink" }
+"~/.config/oh-my-posh/prompt.omp.json" = { source = "~/dotfiles/oh-my-posh/prompt.omp.json", mode = "symlink" }

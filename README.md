@@ -18,9 +18,9 @@ Machine config for the Mac and fserv, managed with [mise](https://mise.jdx.dev).
 
 ```sh
 curl -fsSL https://mise.run | sh   # or: brew install mise
-git clone https://github.com/deankerr/dotfiles ~/code/dotfiles
+git clone https://github.com/deankerr/dotfiles ~/dotfiles
 mkdir -p ~/.config/mise
-ln -s ~/code/dotfiles/mise/config.toml ~/.config/mise/config.toml
+ln -s ~/dotfiles/mise/config.toml ~/.config/mise/config.toml
 ~/.local/bin/mise install
 ~/.local/bin/mise dot apply   # move conflicting existing files aside first
 chsh -s "$(command -v zsh)"
