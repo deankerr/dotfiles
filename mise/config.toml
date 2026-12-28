@@ -48,7 +48,6 @@ zoxide = "latest"
 x = "exit"
 cc = "claude --dangerously-skip-permissions"
 # eza
-ls = "eza"
 ll = "eza -l"
 la = "eza -la"
 # git
