@@ -42,6 +42,7 @@ zoxide = "latest"
 "npm:typescript-language-server" = "latest"
 "npm:vercel" = "latest"
 "npm:vscode-langservers-extracted" = "latest"
+"npm:cf" = "latest"
 
 # Interactive aliases (bash and zsh, needs `mise activate`). Shell functions live in zshrc.
 [shell_alias]
